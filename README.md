@@ -1,6 +1,7 @@
 # Frontend Coding Agent
 
-A terminal-native, AI-powered frontend engineering workbench built on [DeepAgents](https://github.com/langchain-ai/deepagents) and [LangGraph](https://github.com/langchain-ai/langgraph). Describe any web application in natural language from a full-featured **Streaming Terminal UI (TUI)**—the agent designs, writes, compile-checks (`tsc && vite build`), and serves a live **React 18 + TypeScript + Vite + Tailwind CSS** application directly on your host machine (`http://localhost:3000`).
+A terminal-native, AI-powered frontend engineering workbench built on [DeepAgents](https://github.com/langchain-ai/deepagents) 
+(https://github.com/langchain-ai/langgraph). Describe any web application in natural language from a full-featured **Streaming Terminal UI (TUI)**—the agent designs, writes, compile-checks (`tsc && vite build`), and serves a live **React 18 + TypeScript + Vite + Tailwind CSS** application directly on your host machine (`http://localhost:3000`).
 
 ---
 
