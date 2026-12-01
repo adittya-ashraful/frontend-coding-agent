@@ -1,0 +1,327 @@
+/* Dark Luxury Terminal Theme for Frontend Coding Agent TUI */
+
+Screen {
+    background: #0b0d13;
+    color: #e5e7eb;
+}
+
+/* Top Header Bar */
+#top-bar {
+    height: 3;
+    background: #121622;
+    border-bottom: solid #252b3d;
+    padding: 0 2;
+    align: left middle;
+}
+
+#brand-title {
+    width: 1fr;
+    content-align: left middle;
+}
+
+.top-btn {
+    height: 3;
+    min-width: 14;
+    margin-left: 1;
+    background: #1b2133;
+    color: #e5e7eb;
+    border: none;
+}
+
+.top-btn:hover {
+    background: #28314d;
+}
+
+#btn-download-zip {
+    background: #1c2e28;
+    color: #6ee7b7;
+}
+
+#btn-download-zip:disabled {
+    background: #161a26;
+    color: #4b5563;
+}
+
+#btn-toggle-tasks {
+    background: #231e38;
+    color: #c4b5fd;
+}
+
+/* Main 2-Pane Workspace */
+#workspace {
+    height: 1fr;
+    width: 100%;
+}
+
+#chat-column {
+    width: 1fr;
+    height: 100%;
+}
+
+#chat-scroll {
+    height: 1fr;
+    padding: 1 2;
+}
+
+#empty-state {
+    margin: 3 2;
+    padding: 2 3;
+    background: #121622;
+    border: round #252b3d;
+    color: #9ca3af;
+}
+
+#history-container {
+    height: auto;
+}
+
+#live-stream-box {
+    height: auto;
+}
+
+/* User & AI Bubbles */
+.user-bubble-row {
+    height: auto;
+    margin: 1 0;
+    align: right top;
+}
+
+.user-bubble {
+    width: auto;
+    max-width: 85%;
+    height: auto;
+    background: #261f47;
+    border: round #5b45b0;
+    padding: 0 2;
+}
+
+.user-bubble-text {
+    color: #f9fafb;
+}
+
+.bubble-author {
+    margin-bottom: 0;
+}
+
+.ai-bubble {
+    height: auto;
+    margin: 1 0;
+    background: #131826;
+    border: round #262f47;
+    padding: 1 2;
+}
+
+.streaming-bubble {
+    border: round #d97706;
+}
+
+.ai-markdown {
+    margin: 0;
+    padding: 0;
+}
+
+.thinking-indicator {
+    height: auto;
+    margin: 1 0;
+    padding: 0 2;
+    background: #171c2c;
+    border: round #313b59;
+}
+
+/* Tool Activity Cards */
+.tool-activity-group {
+    height: auto;
+    margin: 0 0 1 2;
+}
+
+.tool-card {
+    background: #111521;
+    border: round #232a3e;
+    margin-bottom: 1;
+    padding: 0 1;
+}
+
+.tool-section-header {
+    margin-top: 1;
+}
+
+.tool-pre {
+    height: auto;
+    padding: 0 1;
+    color: #d1d5db;
+}
+
+.tool-syntax {
+    height: auto;
+    margin: 1 0;
+}
+
+.tool-markdown {
+    height: auto;
+    padding: 0 1;
+}
+
+/* New Messages Jump Bar */
+#new-messages-bar {
+    height: 1;
+    background: #312e81;
+    color: #e0e7ff;
+    text-align: center;
+    display: none;
+}
+
+#new-messages-bar.visible-jump {
+    display: block;
+}
+
+/* Host Preview Link Bar */
+.preview-bar {
+    height: 3;
+    background: #0f1e1b;
+    border-top: solid #1f473e;
+    padding: 0 2;
+    align: left middle;
+}
+
+.hidden-bar {
+    display: none;
+}
+
+#preview-status-label {
+    width: 1fr;
+    content-align: left middle;
+}
+
+.preview-btn {
+    height: 3;
+    min-width: 10;
+    margin-left: 1;
+    background: #18302b;
+    color: #a7f3d0;
+    border: none;
+}
+
+.preview-btn:hover {
+    background: #21453d;
+}
+
+.fix-btn {
+    background: #451a1a;
+    color: #fecaca;
+}
+
+.stop-preview-btn {
+    background: #2b1d24;
+    color: #fda4af;
+}
+
+/* Input Bar */
+#input-bar {
+    height: 3;
+    background: #121622;
+    border-top: solid #252b3d;
+    padding: 0 1;
+    align: left middle;
+}
+
+#chat-input {
+    width: 1fr;
+    background: #0d1019;
+    border: tall #2b334a;
+}
+
+#chat-input:focus {
+    border: tall #8b5cf6;
+}
+
+#btn-send {
+    min-width: 12;
+    height: 3;
+    margin-left: 1;
+    background: #6d28d9;
+    color: #ffffff;
+    border: none;
+}
+
+#btn-stop {
+    min-width: 12;
+    height: 3;
+    margin-left: 1;
+    background: #dc2626;
+    color: #ffffff;
+    border: none;
+    display: none;
+}
+
+/* Collapsible Tasks Right Panel */
+.tasks-panel {
+    width: 38;
+    height: 100%;
+    background: #101420;
+    border-left: solid #252b3d;
+    padding: 1 2;
+}
+
+.collapsed-panel {
+    display: none;
+}
+
+#tasks-panel-header {
+    padding-bottom: 1;
+    border-bottom: solid #232a3e;
+    margin-bottom: 1;
+}
+
+#tasks-progress-box {
+    margin-bottom: 1;
+}
+
+#tasks-scroll {
+    height: 1fr;
+}
+
+/* Modals */
+ModalScreen {
+    align: center middle;
+    background: rgba(5, 7, 12, 0.78);
+}
+
+.modal-dialog {
+    width: 72;
+    height: auto;
+    max-height: 85%;
+    background: #141927;
+    border: round #4c1d95;
+    padding: 1 2;
+}
+
+.modal-large {
+    width: 84;
+    height: 28;
+}
+
+.modal-title {
+    margin-bottom: 1;
+}
+
+.modal-subtitle {
+    margin-bottom: 1;
+}
+
+.modal-scroll {
+    height: 1fr;
+    background: #0d1018;
+    border: solid #232a3e;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+.modal-actions {
+    height: 3;
+    margin-top: 1;
+    align: right middle;
+}
+
+.modal-actions Button {
+    margin-left: 1;
+}
